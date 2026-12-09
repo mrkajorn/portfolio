@@ -1,0 +1,9 @@
+baseurl: /portfolio
+title: Portfolio Website
+description: Developer Portfolio
+
+build:
+  publish_dir: _gh_pages
+output:
+  path_source_files: true
+  minify: true
