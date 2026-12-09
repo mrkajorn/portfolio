@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Portfolio Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --surface: #171717;
+      --border: #262626;
+      --text: #e5e5e5;
+      --muted: #a3a3a3;
+      --accent: #5b8ffa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 3rem 2rem; }
+    nav { position: fixed; top: 1rem; left: 50%; transform: translateX(-50%); width: 96%;
+      display: flex; justify-content: space-between; align-items: center;
+      background: rgba(0,0,0,0.5); backdrop-filter: blur(8px);
+      padding: 0.7rem 1.5rem; border-radius: 999px; border: var(--border);
+    }
+    .nav-link { color: var(--muted); text-decoration: none; font-weight: 500; font-size: 14px; transition: color 0.2s; cursor: pointer; }
+    .nav-link:hover { color: var(--text); }
+    main { padding-top: 6rem; min-height: calc(100vh - 3rem); display: flex; flex-direction: column; align-items: center; }
+    header.hero { text-align: center; max-width: 720px; margin: auto; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; background: linear-gradient(180deg, #fff 0%, var(--muted) 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem; }
+    h2 { font-size: clamp(1.5rem, 4vw, 2.5rem); font-weight: 600; line-height: 1.2; color: var(--text); margin-top: 3rem; }
+    .subtle { color: var(--muted); margin-bottom: 1.5rem; }
+    section { margin: 4rem 0; }
+    .grid { display: grid; gap: 1.5rem; max-width: 720px; }
+    .card { background: var(--surface); border: var(--border); border-radius: 16px; padding: 1.5rem; transition: transform 0.2s, border-color 0.2s; }
+    .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .card h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+    a.btn { display: inline-block; background: var(--accent); color: #000; text-decoration: none; padding: 0.75rem 1.5rem; border-radius: 999px; font-weight: 600; transition: opacity 0.2s; }
+    a.btn:hover { opacity: 0.8; }
+    footer { text-align: center; color: var(--muted); padding-bottom: 4rem; }
+    @media (max-width: 640px) { .grid { max-width: 100%; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="#hero" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </div>
+  <main>
+    <header class="hero section" id="hero">
+      <h1>สร้างเว็บไซต์ด้วยตัวคุณเอง</h1>
+      <p class="subtle">Developer & Designer Portfolio — Building digital experiences with passion and precision.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </header>
+    
+    <section id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p style="text-align: center; max-width: 640px; margin: auto;">
+          I create websites and applications that matter. From simple landing pages to complex web apps, I bring technical solutions to real-world problems with clean code and user-focused design.
+        </p>
+      </div>
+    </section>
+    
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Web Application Development</h3>
+          <p>Building scalable, performant web applications with modern frameworks. Focusing on clean architecture and maintainable code.</p>
+        </article>
+        <article class="card">
+          <h3>UI/UX Design</h3>
+          <p>Creating intuitive interfaces that users love. Designing for accessibility and ensuring great experiences across all devices.</p>
+        </article>
+        <article class="card">
+          <h3>Full-Stack Solutions</h3>
+          <p>End-to-end development from database to frontend. Solving complete problems with integrated technical solutions.</p>
+        </article>
+      </div>
+    </section>
+    
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <div style="text-align: center; margin-top: 1rem;">
+          <a href="mailto:your.email@example.com" style="display: inline-block; background: var(--surface); color: var(--text); text-decoration: none; padding: 0.8rem 1.5rem; border-radius: 999px; margin-right: 1rem;">Email</a>
+          <a href="#" style="display: inline-block; background: var(--surface); color: var(--text); text-decoration: none; padding: 0.8rem 1.5rem; border-radius: 999px; margin-right: 1rem;">GitHub</a>
+          <a href="#" style="display: inline-block; background: var(--surface); color: var(--text); text-decoration: none; padding: 0.8rem 1.5rem; border-radius: 999px;">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </div>
+  <footer style="padding-top: 4rem;">
+    <p style="color: var(--muted); font-size: 0.9rem;">© 2025 Portfolio — Built with ❤️</p>
+  </footer>
+  <script>
+    document.querySelectorAll('a').forEach(a => { a.style.textDecoration = 'none'; });
+  </script>
+</body>
+</html>
